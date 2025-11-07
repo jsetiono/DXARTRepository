@@ -1,0 +1,25 @@
+body
+{
+    background-color: black;
+    color: white;
+}
+.center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.center div{
+    width: 50%;
+}
+.center .back
+{
+    display: flex;
+    align-items: center;
+}
+li{
+    color: #679aeb;
+}
+li :hover{
+    color: lightblue
+}
